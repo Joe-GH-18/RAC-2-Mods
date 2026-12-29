@@ -5,6 +5,12 @@ The portal gun from Portal in Ratchet & Clank 2, in the PS3 HD version on the Eu
 and you keep your momentum going through: fall into a portal on the floor and you fly out of the one
 on the wall.
 
+**Download:** the zip on the [newest release](../../releases/latest). [Video](https://www.youtube.com/watch?v=9oyIjKN1NZA)
+
+| ![Weapons fire through a portal](docs/images/portal-bridge.jpg) | ![The moon takes a portal too](docs/images/portal-blue.jpg) |
+|---|---|
+| Weapons fire through a portal | The moon takes a portal too |
+
 | Control | What it does |
 |---|---|
 | Triangle | Quick Select: the Portal Gun has a slot of its own. Pick it to take it out, pick any other weapon to put it away. Triangle twice goes between the gun and the last weapon as for any other. With it out, two bars at the bottom of the screen light up blue and orange once that portal is placed |
@@ -33,7 +39,7 @@ You need:
 
 The mod ships as a patch file, not as a game file: it is applied to your own copy of the game.
 
-1. **Download this repository**: *Code > Download ZIP* on GitHub and unpack it, or
+1. **Download the zip** from the [newest release](../../releases/latest) and unpack it, or
    `git clone https://github.com/Joe-GH-18/RAC-2-Mods.git`.
 2. **Find the game's folder.** In RPCS3, right-click the Trilogy in the game list and choose
    *Open Install Folder*. It holds `PS3_GAME`; the file you need is `PS3_GAME/USRDIR/RC2.ppu.self`.
